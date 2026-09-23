@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "apw-2026-31d"
+assignment: "labs"
+owner:
+  username: "chandamissa"
+  id: 236040356
+  accepted_at: "2026-09-22T15:17:06Z"
+source:
+  owner: "isel-leic-ipw"
+  owner_id: 91895147
+  repo: "apw-2026-labs-template"
+  branch: "main"
