@@ -58,29 +58,4 @@
 
 # 
 
-# \---
-
-# 
-
-# \## Estrutura do Repositório
-
-# 
-
-# ```text
-
-# APW-ISEL/
-
-# ├── lab01/                    # Fundamentos de JavaScript, arrays e funções de ordem superior
-
-# ├── lab02/                    # Objetos, protótipos e manipulação de dados
-
-# ├── lab03/                    # Programação assíncrona: Callbacks e Promises
-
-# ├── lab04/                    # Async/Await, Fetch API e integração de serviços
-
-# ├── package.json              # Dependências (Mocha) e scripts de execução/teste
-
-# ├── .gitignore                # Exclusão da pasta node\_modules e ficheiros locais
-
-# └── README.md
 
